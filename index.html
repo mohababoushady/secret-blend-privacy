@@ -82,9 +82,11 @@ you play, under Google's own privacy terms
   <li><b>Google Play Games</b> (leaderboard) - if you use Play Games, your Play Games profile (gamer name
     and avatar) and the number of levels you have completed are shown on the game's leaderboard. Friends
     rankings show only Play Games friends who chose to share. You can delete this data from your Play Games profile.</li>
-  <li><b>Facebook Login</b> (optional cloud save) - if you link Facebook, we receive your Facebook user id (public profile
+  <li><b>Facebook Login</b> (optional cloud save) - if you link Facebook, we receive your Facebook user id, name and profile picture (public profile
     only; no posts) through Facebook and Google Firebase Authentication, and store your game progress
     (levels, coins, items) in Google Cloud Firestore so it can come back on another phone. Unlink in Settings at any time.
+    Your Facebook name and profile picture are shown to you only, on your own profile page in the game; the picture is
+    kept on your phone, you can change both, and unlinking removes them from the phone.
     <b>Friends ranking:</b> if you allow it, Facebook tells the game which of your Facebook friends also linked the game
     (their name and app user id only). We use this list only to show your ranking among them and do not store it. To be
     ranked, the number of levels you have won is stored in Firestore under your app user id; friends who play can see it.
@@ -172,9 +174,10 @@ we use only established services and collect as little as the game needs.</p>
   <li><b>Google Play Games</b> (لوحة الصدارة): إذا استخدمت Play Games، يظهر ملفك فيها (اسم اللاعب والصورة)
     وعدد المراحل التي أنهيتها في لوحة صدارة اللعبة. ترتيب الأصدقاء يعرض فقط أصدقاءك في Play Games الذين اختاروا
     المشاركة. يمكنك حذف هذه البيانات من ملفك في Play Games.</li>
-  <li><b>تسجيل الدخول بفيسبوك</b> (حفظ سحابي اختياري): إذا ربطت فيسبوك نستلم معرّف حسابك على فيسبوك (الملف العام فقط،
+  <li><b>تسجيل الدخول بفيسبوك</b> (حفظ سحابي اختياري): إذا ربطت فيسبوك نستلم معرّف حسابك على فيسبوك واسمك وصورتك (الملف العام فقط،
     بدون المنشورات) عبر فيسبوك وGoogle Firebase Authentication، ونحفظ تقدّمك في اللعبة (المراحل والعملات
     والمقتنيات) في Google Cloud Firestore ليرجع على هاتف آخر. يمكنك إلغاء الربط من الإعدادات في أي وقت.
+    يظهر اسمك وصورتك من فيسبوك لك وحدك في صفحة البروفايل داخل اللعبة، والصورة محفوظة على هاتفك فقط، ويمكنك تغييرهما، وإلغاء الربط يحذفهما من الهاتف.
     <b>ترتيب الأصدقاء:</b> إذا سمحت بذلك، يخبر فيسبوك اللعبة بأصدقائك على فيسبوك الذين ربطوا اللعبة أيضًا (الاسم ومعرّف
     المستخدم في التطبيق فقط). نستخدم هذه القائمة لعرض ترتيبك بينهم فقط ولا نحفظها. ولكي تظهر في الترتيب، نحفظ عدد
     المراحل التي فزت بها في Firestore تحت معرّفك في التطبيق، ويستطيع أصدقاؤك الذين يلعبون رؤيته. لحذف حفظك السحابي
